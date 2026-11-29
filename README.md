@@ -2,10 +2,6 @@
 
 A small text-only Fluxer client for a homebrew-enabled PS Vita or PS TV.
 
-**Status:** version 1.0.1, untested on hardware. It compiles to a VPK, and the
-network and data code passes a PC test against a mock server. Version 1.0 launched
-on a real Vita; sign-in onwards is still unconfirmed on hardware.
-
 ## What it does
 
 - Signs in with a code you approve on your phone or computer (no password on the Vita)
