@@ -1,3 +1,5 @@
+<img width="960" height="544" alt="fluxvita-splash" src="https://github.com/user-attachments/assets/99d013cf-688a-41d6-a650-2072d1afce4e" />
+
 # FluxVita
 
 A small text-only Fluxer client for a homebrew-enabled PS Vita or PS TV.
