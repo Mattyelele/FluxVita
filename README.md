@@ -2,10 +2,6 @@
 
 A small Fluxer client for a homebrew-enabled PS Vita or PS TV.
 
-**Status:** version 2.4. It compiles to a VPK and passes PC tests against a mock
-server. Version 1.5 worked on a real Vita; the read-only markers have not run on
-hardware yet.
-
 **It is built as "unsafe" homebrew**, because that is what lets it read your
 picture and video folders. Turn on *Settings > HENkaku Settings > Enable Unsafe
 Homebrew*, and expect VitaShell to warn about extended permissions when you
@@ -27,8 +23,10 @@ trust. The code reads `ux0:picture`, `ux0:video` and its own `ux0:data/fluxvita`
 - Sends pictures and videos from the Vita, or a new photo from either camera
 - Shows avatars, community icons and a small preview of the first image in a message
 - Reconnects and resumes after Wi-Fi drops
+- full-size image viewing
+- replies
 
-Not included: full-size image viewing, animation, link previews, emoji pictures, reactions, replies, threads,
+Not included: animation, link previews, emoji pictures, reactions, threads,
 voice, notifications. Content
 warnings and 18+ prompts are not shown. Spoiler and explicit-flagged images, and
 all previews in 18+ or content-warning channels, are left out (the message text
